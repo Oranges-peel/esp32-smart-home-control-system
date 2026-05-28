@@ -1,6 +1,6 @@
 # ESP32 Smart Home Control System
 
-基于 ESP32 的多场景智能家居控制项目，集环境感知、设备联动、本地按键控制与云端控制于一体，适合用于嵌入式项目展示与个人作品集整理。
+基于 ESP32 的多场景智能家居控制项目，集环境感知、设备联动、本地按键控制与云端控制于一体。本项目由本人独立设计、调试和完善，重点展示嵌入式系统架构、传感器数据采集、设备联动控制、自动化规则设计与云端接入能力。
 
 ## 项目简介
 
@@ -47,15 +47,16 @@
 
 ```text
 ESP32-SmartHome/
-├─ SmartHome.ino
-├─ config.h / config.cpp
-├─ sensors.h / sensors.cpp
-├─ actuators.h / actuators.cpp
-├─ buttons.h / buttons.cpp
-├─ modes.h / modes.cpp
-├─ logic.h / logic.cpp
-├─ oled.h / oled.cpp
-├─ cloud.h / cloud.cpp
+├─ SmartHome/
+│  ├─ SmartHome.ino
+│  ├─ config.h / config.cpp
+│  ├─ sensors.h / sensors.cpp
+│  ├─ actuators.h / actuators.cpp
+│  ├─ buttons.h / buttons.cpp
+│  ├─ modes.h / modes.cpp
+│  ├─ logic.h / logic.cpp
+│  ├─ oled.h / oled.cpp
+│  ├─ cloud.h / cloud.cpp
 ├─ README.md
 ├─ LICENSE
 └─ .gitignore
@@ -63,7 +64,7 @@ ESP32-SmartHome/
 
 ## 使用方法
 
-1. 使用 Arduino IDE 打开 `SmartHome.ino`。
+1. 使用 Arduino IDE 打开 `SmartHome/SmartHome.ino`。
 2. 安装上述依赖库，并确认 ESP32 开发板支持已配置完成。
 3. 在 `config.cpp` 中填写你的 WiFi、Blinker 授权信息与设备版本号。
 4. 按实际接线检查 `config.h` 中的引脚定义是否与硬件一致。
