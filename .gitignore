@@ -1,0 +1,33 @@
+# Build outputs
+build/
+out/
+*.elf
+*.bin
+*.hex
+*.map
+*.uf2
+
+# Arduino / ESP32 caches
+*.ino.cpp
+*.preproc
+.cache/
+.pio/
+.platformio/
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary and system files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+
+# Local configuration or secrets
+secrets.*
+credentials.*
